@@ -1,0 +1,26 @@
+body{
+  background:#f6f8fb;
+}
+
+.search-group{
+  width: 320px;
+}
+
+.table img{
+  width:70px;
+  height:70px;
+  object-fit:cover;
+  border-radius:10px;
+  border:1px solid #e5e7eb;
+  background:#fff;
+}
+
+.badge{
+  font-weight:500;
+}
+
+@media (max-width: 576px){
+  .search-group{
+    width: 100%;
+  }
+}

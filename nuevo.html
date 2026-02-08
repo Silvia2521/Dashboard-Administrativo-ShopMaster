@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopMaster | Nuevo Producto</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <nav class="navbar navbar-dark bg-primary shadow-sm">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand fw-semibold" href="index.html">
+        <--- Regresar
+      </a>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-7">
+
+        <div class="card shadow-sm border-0">
+          <div class="card-body p-4">
+            <h1 class="h5 fw-semibold mb-3">Nuevo producto</h1>
+
+            <form id="formNuevo">
+              <div class="mb-3">
+                <label class="form-label">Titulo</label>
+                <input id="nuevoTitulo" type="text" class="form-control" required />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Precio</label>
+                <input id="nuevoPrecio" type="number" class="form-control" step="0.01" required />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Descripcion</label>
+                <textarea id="nuevoDesc" class="form-control" rows="3"></textarea>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Categoria</label>
+                <input id="nuevoCategoria" type="text" class="form-control" placeholder="Ej: smartphones" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Stock</label>
+                <input id="nuevoStock" type="number" class="form-control" />
+              </div>
+
+              <div class="d-flex gap-2 flex-wrap">
+                <button id="btnCrear" type="submit" class="btn btn-success">
+                  Crear
+                </button>
+                <a href="index.html" class="btn btn-outline-secondary">
+                  Cancelar
+                </a>
+              </div>
+
+              <div id="msgNuevo" class="small text-muted mt-3"></div>
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="nuevo.js"></script>
+</body>
+</html>
